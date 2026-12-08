@@ -18,13 +18,13 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "SMIClientCore",
-            url: "https://salesforce-async-messaging.s3.amazonaws.com/public/ios/1.13.3/SMIClientCore-Release.xcframework.zip",
-            checksum: "e7272e79c6a0379cf0d64fb26f270ddee6954970136da9f87598494c9002e453"
+            url: "https://salesforce-async-messaging.s3.amazonaws.com/public/ios/1.13.4/SMIClientCore-Release.xcframework.zip",
+            checksum: "45808fead3b2f86de53cb2fa52b2afd718bc79f82811e287a3ed9a5519155640"
         ),
         .binaryTarget(
             name: "SMIMultimediaCommon",
-            url: "https://salesforce-async-messaging.s3.amazonaws.com/public/ios/1.13.3/SMIMultimediaCommon-Release.xcframework.zip",
-            checksum: "32803c1ca1a5fdab25be51600693d93eeb07eee63f51727f43ec6495ca2be6b5"
+            url: "https://salesforce-async-messaging.s3.amazonaws.com/public/ios/1.13.4/SMIMultimediaCommon-Release.xcframework.zip",
+            checksum: "69250b39f4cc4f81846dc3e2eb8fe14b7608ab3bd5a25e934ed65b8c11503e0c"
         ),
         .target(
             name: "SMIClientCoreWrapper",
